@@ -1,0 +1,6 @@
+{
+  "name": "Virasat AI",
+  "description": "AI-Powered Multilingual Digital Heritage Ecosystem for India's Tangible & Intangible Cultural Heritage",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
