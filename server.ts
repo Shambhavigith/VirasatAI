@@ -11,7 +11,7 @@ import { CommunityContribution } from './src/types';
 
 dotenv.config();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 // Lazy initialization of Gemini client
 let geminiClient: GoogleGenAI | null = null;
